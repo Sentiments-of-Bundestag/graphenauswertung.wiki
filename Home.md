@@ -1,1 +1,1 @@
-Welcome to the graphenauswertung wiki!
+[Fragestellungen](Fragestellungen)
