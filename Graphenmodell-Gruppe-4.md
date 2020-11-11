@@ -1,1 +1,1 @@
-![Graphenmodell Gruppe 4](https://i.ibb.co/8BkYq2S/5df2094e-2ef6-4593-97c4-2e9e60654374.jpg)
+![Graphenmodell Gruppe 4](https://i.ibb.co/fpMth6W/119c135c-84f1-405f-95c9-c1baeb51ab01.jpg)
